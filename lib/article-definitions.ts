@@ -47,13 +47,6 @@ export const ARTICLES: ArticleDefinition[] = [
     hidden: true,
   },
   {
-    id: 6,
-    title: 'Is multi-head attention really doing the job?',
-    description: 'Alternative mechanisms to traditional attention.',
-    slug: 'multi-head-attention',
-    delay: 5,
-  },
-  {
     id: 7,
     title: 'The journey of activation functions',
     description: 'Evolution of activation functions in neural networks.',
